@@ -1,0 +1,33 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  text-colour: white;
+
+  background-size: cover;        
+  background-repeat: no-repeat;  
+  background-position: center;   
+}
+
+/* Coffee item card */
+.item {
+  background-color: white;
+  width: 220px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 8px;
+
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Button style */
+button {
+  background-color: #6f4e37; 
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #4b2e1f; 
